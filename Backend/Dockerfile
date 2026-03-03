@@ -1,18 +1,12 @@
-# Use official Python image
-FROM python:3.12-slim
+FROM node:18-slim
 
-# Set working directory
 WORKDIR /app
 
-# Copy requirements and install dependencies
-COPY requirements.txt ./
-RUN pip install --no-cache-dir -r requirements.txt
+COPY package*.json ./
+RUN npm install --production
 
-# Copy all backend code
 COPY . .
 
-# Set environment variable for Hugging Face Spaces
-ENV HF_HOME=/tmp/huggingface
+EXPOSE 8080
 
-# Start FastAPI app using run.py
-CMD ["python", "run.py"]
+CMD ["npm", "start"]

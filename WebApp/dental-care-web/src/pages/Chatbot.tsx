@@ -1,7 +1,6 @@
 import { useState } from "react";
-import { Box, TextField, IconButton, CircularProgress, Typography } from "@mui/material";
+import { TextField, IconButton, CircularProgress } from "@mui/material";
 import SendIcon from "@mui/icons-material/Send";
-import NavBar from "../components/Navbar";
 import ChatMessage from "../components/ChatMessage";
 import QuickSuggestions from "../components/QuickSuggestions";
 import { sendChatbotMessage } from "../services/apiService";

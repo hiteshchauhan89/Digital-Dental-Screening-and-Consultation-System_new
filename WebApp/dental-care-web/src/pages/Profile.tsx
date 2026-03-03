@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
-import { Box, Typography, Paper, Button, List, ListItem, ListItemText, TextField, Dialog, DialogTitle, DialogContent, DialogActions } from "@mui/material";
-import { useNavigate } from "react-router-dom";
 import NavBar from "../components/Navbar";
+import { Typography, Paper, Button, List, ListItem, ListItemText, TextField, Dialog, DialogTitle, DialogContent, DialogActions } from "@mui/material";
 import { getToken, clearToken } from "../services/authStorage";
+import { useNavigate } from "react-router-dom";
 import { getUserDetails, updateUserDetails, fetchClinics } from "../services/apiService";
 import "../styles/Profile.css";
 
